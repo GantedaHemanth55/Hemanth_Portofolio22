@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-template="editorial">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf8f5" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Hemanth Kumar Ganteda — Robotics Engineer Portfolio</title>
+  <meta
+    name="description"
+    content="Professional portfolio for Hemanth Kumar Ganteda — Robotics Engineer at The Energy Lab focusing on autonomous systems, ROS, Python, and C++."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hemanth Kumar Ganteda — Robotics Engineer Portfolio" />
+  <meta
+    property="og:description"
+    content="Robotics Engineer at The Energy Lab focusing on autonomous systems, ROS, Python, and C++."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Hemanth Kumar Ganteda — Robotics Engineer Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Robotics Engineer at The Energy Lab focusing on autonomous systems, ROS, Python, and C++."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="brand-initials">HG</span>
+        <span class="brand-name" id="brand-name">Hemanth Kumar Ganteda</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#focus">Focus Areas</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-print" id="print-btn" title="Print or save as PDF">
+          Save PDF
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-availability">Robotics Engineer @ The Energy Lab (TEL)</span>
+          </div>
+          <h1 class="hero-title" id="hero-name">Hemanth Kumar Ganteda</h1>
+          <p class="hero-headline" id="hero-headline"></p>
+          <p class="hero-subheadline" id="hero-subheadline"></p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">Get in Touch</a>
+            <a
+              id="hero-linkedin"
+              href="https://www.linkedin.com/in/hemanth-kumar-ganteda-34a90a252"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn Profile ↗
+            </a>
+            <a href="#experience" class="btn btn-ghost">View Experience</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile Highlights">
+          <div class="avatar-row">
+            <div class="avatar-circle" id="avatar-initials">HG</div>
+            <div>
+              <div class="avatar-name" id="card-name">Hemanth Kumar Ganteda</div>
+              <div class="avatar-loc" id="card-location">Andhra Pradesh, India</div>
+            </div>
+          </div>
+          <dl class="highlight-list" id="highlight-list"></dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Main Portfolio Body (adapts cleanly across Editorial, Studio, and Classic templates) -->
+    <div class="container portfolio-flow">
+      <!-- About -->
+      <section id="about" class="section">
+        <div class="section-header">
+          <span class="section-kicker">01 · Profile</span>
+          <h2 class="section-title">About</h2>
+        </div>
+        <div class="surface-card about-card" id="about-content"></div>
+      </section>
+
+      <!-- Experience & Training -->
+      <section id="experience" class="section">
+        <div class="section-header">
+          <span class="section-kicker">02 · Background</span>
+          <h2 class="section-title">Experience &amp; Technical Training</h2>
+        </div>
+        <div class="cards-stack" id="experience-list"></div>
+      </section>
+
+      <!-- Education -->
+      <section id="education" class="section">
+        <div class="section-header">
+          <span class="section-kicker">03 · Academics</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div id="education-list" class="cards-stack"></div>
+      </section>
+
+      <!-- Focus Areas -->
+      <section id="focus" class="section">
+        <div class="section-header">
+          <span class="section-kicker">04 · Core Domains</span>
+          <h2 class="section-title">Robotics &amp; Technical Focus</h2>
+        </div>
+        <div class="projects-grid" id="focus-list"></div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <div class="section-header">
+          <span class="section-kicker">05 · Capabilities</span>
+          <h2 class="section-title">Skills &amp; Tools</h2>
+        </div>
+        <div class="skills-grid" id="skills-list"></div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="surface-card contact-card">
+          <div>
+            <span class="section-kicker">06 · Connect</span>
+            <h2 class="section-title">Let’s Connect</h2>
+            <p class="contact-desc">
+              Reach out directly via email, mobile, or LinkedIn for autonomous systems, robotics engineering, ROS, and machine learning collaborations.
+            </p>
+          </div>
+          <div class="contact-actions" id="contact-actions"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="footer-year"></span> <span id="footer-name">Hemanth Kumar Ganteda</span>.
+      </p>
+      <p class="footer-note">
+        Robotics Engineer · Autonomous Systems &amp; ROS
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
