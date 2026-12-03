@@ -1,29 +1,57 @@
 # Hemanth Kumar Ganteda — Portfolio
 
-Personal portfolio website built in an **Ivory Editorial** light theme, highlighting work as a Robotics Engineer at The Energy Lab focusing on autonomous systems, ROS, Python, and C++.
+Personal portfolio website built in an **Ivory Editorial** light theme (`#FAF8F5` warm alabaster & `#245C4B` botanical sage), showcasing work as a **Robotics Engineer at The Energy Lab** focused on building autonomous systems with **ROS, Python, and C++**.
 
-## Files
+## Features
 
-- `index.html` — Semantic HTML5 structure and mobile/iOS/Android metadata
-- `styles.css` — Responsive Ivory Editorial theme (`#FAF8F5` / `#245C4B`), safe-area support, and print-to-PDF styles
-- `data.js` — Profile data (headline, bio, experience, education, focus areas, skills, contact)
-- `script.js` — Dynamic rendering, print trigger, and accessible mobile navigation
-- `favicon.svg` — Vector monogram icon
-- `.nojekyll` — Disables Jekyll preprocessing on GitHub Pages
+- **Ivory Editorial Light Design:** High-contrast light palette with `Newsreader` serif display headings and `Plus Jakarta Sans` body typography.
+- **Cross-Device Responsive Layout:** Comfortable on Apple iOS (iPhone/iPad Safari with safe-area support), Android browsers, tablets, and desktop PCs.
+- **Accessible Mobile Navigation:** 44px+ touch targets, `Escape`/click-outside drawer closing, and sticky-header scroll offset.
+- **Print / Save as PDF:** Built-in `@media print` stylesheet triggered from the **Save PDF** header button.
+- **Zero Build Step:** Pure HTML, CSS, and vanilla JavaScript — ready for instant static hosting on GitHub Pages.
 
-## Customize
+## Project Structure
 
-Edit `data.js` to update experience, focus areas, skills, or add links (e.g., GitHub repositories or project demos).
+```text
+portfolio/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml  # CI/CD workflow: validates JS & deploys to GitHub Pages
+├── index.html          # Semantic HTML5 layout, SEO/Open Graph metadata, mobile tags
+├── styles.css          # Ivory Editorial theme, responsive breakpoints, print styles
+├── data.js             # Profile data (bio, experience, education, focus areas, skills, contact)
+├── script.js           # DOM rendering, Save PDF button, and mobile menu controls
+├── favicon.svg         # Vector "HG" monogram icon
+├── .nojekyll           # Disables Jekyll processing on GitHub Pages
+├── .gitignore          # Excludes OS, build output, and editor temporary files
+└── README.md           # Project documentation and deployment guide
+```
 
-## Host on GitHub Pages
+## Local Preview
 
-1. Create a public repository on GitHub (name it `<username>.github.io` for a root domain site, or `portfolio`).
-2. Upload all files in this folder (or push via Git):
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Deploy Ivory Editorial portfolio"
-   git remote add origin https://github.com/<username>/<repo>.git
-   git push -u origin main
-   ```
-3. In GitHub, open **Settings → Pages**, set **Source** to **Deploy from a branch**, choose **`main`** and **`/ (root)`**, then click **Save**.
+Open `index.html` directly in any browser, or run a lightweight local server:
+
+```bash
+cd /home/hemanth/portfolio
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
+
+## Customization
+
+All portfolio content is centralized in `data.js`. Update `window.PROFILE_DATA` to modify your headline, About bio, Experience, Education, Focus Areas, Skills, or Contact links.
+
+## Deploy & CI/CD with GitHub Actions
+
+This repository includes a CI/CD workflow at `.github/workflows/deploy.yml` that automatically validates `data.js` and `script.js` on every push to `main` and deploys the site to GitHub Pages.
+
+1. Push all files (including `.github/workflows/deploy.yml`) to `main` in your public GitHub repository.
+2. Open **Settings → Pages** in your repository.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Whenever you edit `data.js` (locally or directly on GitHub) and commit to `main`, the workflow automatically validates and updates your live site.
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/hemanth-kumar-ganteda-34a90a252](https://www.linkedin.com/in/hemanth-kumar-ganteda-34a90a252)
+- **Email:** hemanthkumarganteda@gmail.com
